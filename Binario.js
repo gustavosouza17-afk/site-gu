@@ -34,7 +34,7 @@ function binarioIP() {
 
     if (
         partes.length !== 4 ||
-        partes.some(n => !/^\d{1,3}$/.test(n) || Number(n) > 0)
+        partes.some(n => !/^\d{1,3}$/.test(n) || Number(n) > 255)
     ) {
         resultado.innerText = "IP inválido!";
         return;
